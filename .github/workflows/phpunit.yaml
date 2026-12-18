@@ -28,11 +28,13 @@ jobs:
                     - { dd: '6.4.*', sf: '7.1.*', php: '8.3', is_next: false }
                     - { dd: '6.4.*', sf: '7.2.*', php: '8.3', is_next: false }
                     - { dd: '6.4.*', sf: '8.0.*', php: '8.4', is_next: false }
+                    - { dd: '6.4.*', sf: '8.0.*', php: '8.5', is_next: false }
+                    - { dd: '6.4.*', sf: '8.0.*', php: '8.6', is_next: false }
 
         steps:
 
             - name: Checkout
-              uses: actions/checkout@v4
+              uses: actions/checkout@v7
 
             - name: Setup PHP
               uses: shivammathur/setup-php@v2

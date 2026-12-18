@@ -30,6 +30,9 @@ jobs:
                     - { dd: '6.4.*', sf: '8.0.*', php: '8.4', is_next: false }
                     - { dd: '6.4.*', sf: '8.0.*', php: '8.5', is_next: false }
                     - { dd: '6.4.*', sf: '8.0.*', php: '8.6', is_next: false }
+                    - { dd: '6.4.*', sf: '8.1.*', php: '8.4', is_next: false }
+                    - { dd: '6.4.*', sf: '8.1.*', php: '8.5', is_next: false }
+                    - { dd: '6.4.*', sf: '8.1.*', php: '8.6', is_next: false }
 
         steps:
 
